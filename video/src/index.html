@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf8><style>@font-face{font-family:Title;src:url(fonts/title.ttf);font-weight:100 900}@font-face{font-family:Body;src:url(fonts/body.ttf);font-weight:100 900}body{margin:0;background:#000}</style><canvas id=c width=1920 height=1080></canvas>
+<script src=data.js></script><script src=lib.js></script><script src=scenes.js></script><script>
+const cv=document.getElementById('c'),G=cv.getContext('2d'),SC=1,FADE=.9;
+const grain=[0,1,2,3].map(k=>{const c=mk(512,512),g=c.getContext('2d'),d=g.createImageData(512,512),r=rnd(k+90);for(let i=0;i<d.data.length;i+=4){const v=r()*255;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=12}g.putImageData(d,0,0);return c});
+const one=(g,i,T)=>{const s=TL[i],t=T-s.start;g.save();S[s.id](g,t,s.dur,s.subs.map(x=>x[0]));g.restore()};
+const buf=mk();
+function wrap(g,s,w){const L=[''];for(const k of s.split(' ')){const n=(L.at(-1)+' '+k).trim();if(g.measureText(n).width>w)L.push(k);else L[L.length-1]=n}if(L.length==2&&w>400){for(let q=w;q>300;q-=30){const M=wrap0(g,s,q);if(M.length>2)break;L.splice(0,2,...M)}}return L}
+function wrap0(g,s,w){const L=[''];for(const k of s.split(' ')){const n=(L.at(-1)+' '+k).trim();if(g.measureText(n).width>w)L.push(k);else L[L.length-1]=n}return L}
+function frame(f){const T=f/FPS;let i=TL.findIndex(s=>T<s.start+s.dur);if(i<0)i=TL.length-1;const s=TL[i],t=T-s.start;G.setTransform(1,0,0,1,0,0);G.globalAlpha=1;G.fillStyle='#000';G.fillRect(0,0,W,H);
+ // centred cross dissolve on top of next scene's first moments
+ one(G,i,T);if(i>0&&t<FADE){const b=buf.getContext('2d');b.setTransform(1,0,0,1,0,0);b.globalAlpha=1;b.fillStyle='#000';b.fillRect(0,0,W,H);one(b,i-1,T);G.globalAlpha=1-ss(0,FADE,t);G.drawImage(buf,0,0);G.globalAlpha=1}
+ const v=cached('vig',W,H,g=>{const q=g.createRadialGradient(W/2,H/2,H*.45,W/2,H/2,H*1.08);q.addColorStop(0,'rgba(0,0,0,0)');q.addColorStop(1,'rgba(4,2,10,.62)');g.fillStyle=q;g.fillRect(0,0,W,H);g.fillStyle=lg(g,0,820,0,H,['rgba(0,0,0,0)','rgba(0,0,0,.5)']);g.fillRect(0,820,W,260)});G.drawImage(v,0,0);
+ const n=grain[Math.floor(f/2)%4],ox=-hash(f>>1)*512,oy=-hash((f>>1)+5)*512;for(let x=ox;x<W;x+=512)for(let y=oy;y<H;y+=512)G.drawImage(n,x,y);
+ for(const[a,b,x]of s.subs)if(t>=a-.05&&t<b+.3){G.font='500 42px Body';const L=wrap(G,x,1350);let P=[L];if(L.length>2){P=[L.slice(0,2),L.slice(2)];}const pi=P.length>1&&t>a+(b-a)*P[0].join(' ').length/x.length?1:0;const al=Math.min(ss(a-.05,a+.2,t),1-ss(b+.05,b+.3,t));P[pi].forEach((q,k)=>txt(G,q,960,1000-(P[pi].length-1-k)*56,42,'#fffaf0',{f:'Body',a:al,sh:10}));}
+ const e=ss(0,1.5,T)*(1-ss(TOTAL-.8,TOTAL-.05,T));if(e<1){G.fillStyle=`rgba(0,0,0,${1-e})`;G.fillRect(0,0,W,H)}}
+window.ready=document.fonts.load('700 40px Title').then(()=>document.fonts.load('500 40px Body'));
+</script>
