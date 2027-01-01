@@ -6,7 +6,7 @@ cam: (dx, dy, zoom_from, zoom_to)  dx/dy = parallax travel, fraction of frame wi
 """
 STY = ", 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric"
 NIGHT = ", moonlit night, deep blue darkness, mist"
-NEG = ("modern building, car, road, concrete, electric light, power lines, smartphone, plastic, text, watermark, logo, "
+NEG = ("chimney, two storey, western house, glass window, light bulb, hoodie, modern building, car, road, concrete, electric light, power lines, smartphone, plastic, text, watermark, logo, "
        "cartoon, anime, painting, cgi, deformed, extra limbs, extra fingers, gore, blood, oversaturated")
 
 CHAPTERS = {
@@ -40,9 +40,9 @@ S("title",0,[],"misty Borneo jungle valley at night, layered black hills, full m
 S("c1a",1,[("Borneo Utara, tahun enam puluhan. Tanah yang kini dikenali sebagai Sabah.","North Borneo, the 1960s. The land known today as Sabah.",.6)],
  "aerial view of small traditional wooden stilt house village with thatched roofs in a green river valley surrounded by Borneo rainforest hills, golden dusk, smoke from cooking fires", cam=(.035,0,1.0,1.05), fx=["chapter","haze"], snd="dusk", lead=4.2, shot="High wide establishing shot, slow lateral drift."),
 S("c1b",1,[("Di banyak kampung, belum ada lampu elektrik. Apabila senja tiba, cahaya hanya datang daripada pelita minyak tanah.","In many villages there was no electric light. At dusk, the only glow came from kerosene lamps.",.5)],
- "close-up of an old kerosene lamp burning with warm flame on a wooden table inside a dark traditional wooden house, rough plank wall", cam=(-.02,0,1.0,1.08), fx=["flicker","dust"], snd="indoor", shot="Close-up, eye level, gentle push-in on the flame."),
+ "close-up of one antique oil lantern with a small orange fire flame on a cotton wick behind soot-stained glass, on a wooden table, dark plank wall, candlelight glow", cam=(-.02,0,1.0,1.08), fx=["flicker","dust"], snd="indoor", shot="Close-up, eye level, gentle push-in on the flame."),
 S("c1c",1,[("Orang dewasa pulang dari kebun dan sungai. Pintu ditutup. Tingkap diselak rapat.","The grown-ups came home from the fields and the river. Doors were closed. Windows were bolted.",.5)],
- "villagers in cotton shirts and sarongs seen from behind walking home on a dirt path carrying woven back baskets, 1960s rural Borneo, wooden stilt houses, dusk light", cam=(.02,0,1.0,1.07), fx=["haze"], snd="dusk", shot="Medium wide from behind, following the villagers."),
+ "villagers in cotton shirts and sarongs seen from behind walking home on a jungle dirt path carrying woven back baskets, 1960s rural Borneo, thatched stilt houses, dusk light, clear sky", cam=(.02,0,1.0,1.07), fx=["haze"], snd="dusk", shot="Medium wide from behind, following the villagers."),
 S("c1d",1,[("Dan pada waktu itulah, orang tua mula bercerita.","And that was the hour when the elders began telling their stories.",.5),
  ("Cerita tentang semangat hutan. Tentang larangan. Tentang sesuatu yang bergerak di luar cahaya pelita.","Stories of forest spirits. Of forbidden things. Of something that moved beyond the lamplight.",.5)],
  "interior of a dark wooden kampung house at night, warm oil lamp light, open window looking out to black jungle, woven mats on floor, nobody", cam=(.025,0,1.0,1.08), fx=["flicker","dust"], snd="indoor", shot="Interior wide, slow push toward the dark window."),
@@ -56,10 +56,10 @@ S("c2b",2,[("Orang itu dikatakan menuntut ilmu ghaib yang sangat tua.","That per
  ("Ilmu yang datang bersama perjanjian suci… dan pantang larang yang tidak boleh dilanggar.","Knowledge that came with sacred agreements… and taboos that must never be broken.",.6)],
  "old wooden bowl, dried herbs, betel nut, woven cloth and a small burning candle on a plank floor in a dark hut, smoke rising, still life", cam=(-.02,0,1.0,1.1), fx=["flicker","dust"], snd="mystic", shot="Overhead three-quarter close-up, slow push-in."),
 S("c2c",2,[("Pada siang hari, tiada apa yang kelihatan luar biasa. Dia bekerja, berbual, dan berjalan di lorong yang sama.","By day, nothing seemed unusual. They worked, they talked, they walked the same paths.",.5)],
- "lone person seen from behind in plain 1960s rural clothing and straw hat walking along a village path between wooden stilt houses, afternoon light, long shadow", cam=(.02,0,1.0,1.08), fx=["haze"], snd="day", shot="Medium wide from behind. Identity never shown."),
+ "one single solitary man alone, seen from behind, conical woven hat, cotton shirt and batik sarong, walking on an empty tropical village path, coconut palms, wooden stilt houses, long shadow", cam=(.02,0,1.0,1.08), fx=["haze"], snd="day", shot="Medium wide from behind. Identity never shown."),
 S("c2d",2,[("Namun orang tua-tua percaya ada tandanya.","But the elders believed there were signs.",.5),
  ("Mata yang merah. Dan sehelai kain yang sentiasa dililit di leher.","Bloodshot eyes. And a cloth, always wrapped around the neck.",.7)],
- "close-up from behind of a person's shoulders with a faded woven cloth scarf wrapped around the neck, face not visible, dim wooden house interior, side light", cam=(-.02,0,1.0,1.1), fx=["dust"], snd="mystic", shot="Close-up on the cloth, from behind. Shallow focus."),
+ "close-up from behind of a black haired Malaysian villager in thin white cotton shirt, faded checkered cotton cloth wound tightly around the neck, face turned away, dim bamboo house, side light", cam=(-.02,0,1.0,1.1), fx=["dust"], snd="mystic", shot="Close-up on the cloth, from behind. Shallow focus."),
 S("c2e",2,[("Ini kepercayaan, bukan bukti. Mata merah boleh berpunca daripada asap, debu, atau malam tanpa tidur.","This was belief, not proof. Red eyes can come from smoke, from dust, or from a sleepless night.",.5),
  ("Tetapi di sebuah kampung kecil, bisikan sahaja sudah cukup untuk menimbulkan rasa takut.","But in a small village, a whisper alone was enough to stir fear.",.7)],
  "silhouettes of two villagers whispering at the doorway of a wooden stilt house at dusk, orange sky, backlit, distant", cam=(.02,0,1.0,1.07), fx=["haze"], snd="dusk", shot="Medium wide, backlit silhouettes, slow push-in."),
@@ -67,23 +67,23 @@ S("c2e",2,[("Ini kepercayaan, bukan bukti. Mata merah boleh berpunca daripada as
 S("c3a",3,[("Kemudian, malam pun turun.","Then, night fell.",.9)],
  "traditional wooden stilt house village at night under full moon, thatched roofs, one dim lit window, palm trees, mist on ground"+NIGHT, cam=(.03,0,1.0,1.06), fx=["chapter","fog"], snd="night", lead=4.2, shot="Wide, moonlit village, slow lateral drift."),
 S("c3b",3,[("Di dalam sebuah rumah yang gelap, menurut legenda, sesuatu yang mengerikan berlaku.","Inside a darkened house, the legend says, something dreadful took place.",.7)],
- "old isolated wooden stilt house at the edge of black jungle at night, no lights, dark open doorway, moonlight, ominous, fog"+NIGHT, cam=(0,0,1.0,1.16), fx=["fog"], snd="tension", shot="Low angle, creeping push toward the black doorway."),
+ "abandoned unlit black wooden stilt hut with thatched roof at the edge of jungle at night, pitch black windows and doorway, ominous silhouette, fog"+NIGHT, cam=(0,0,1.0,1.16), fx=["fog"], snd="tension", shot="Low angle, creeping push toward the black doorway."),
 S("c3c",3,[("Kepala orang itu terpisah daripada tubuhnya.","The person's head separated from the body.",.9),
  ("Ia naik ke udara, dengan perut dan organ-organ dalaman tergantung di bawahnya.","It rose into the air, with the stomach and internal organs hanging beneath it.",.9)],
- "pale moonlight shining through gaps of a dark wooden plank wall inside an empty old house, dust and mist in the light beams, nearly black, nobody", cam=(0,.02,1.0,1.06), fx=["dust","creature:rise:0.62"], snd="tension", shot="Interior, locked. A shadow rises through the moonbeams."),
+ "inside an empty dark bamboo hut at night, open window in the centre with bright blue moonlit mist outside, light beams falling on the plank floor, black walls, nobody", cam=(0,.02,1.0,1.06), fx=["dust","creature:rise:0.62"], snd="tension", shot="Interior, locked. A shadow rises through the moonbeams."),
 S("c3d",3,[("Lalu ia terbang… menembusi kegelapan.","Then it flew… into the darkness.",1.0)],
- "looking over rooftops of thatched wooden stilt houses toward jungle and large low full moon at night, wide open sky"+NIGHT, cam=(-.035,0,1.05,1.0), fx=["fog","creature:fly:0.24"], snd="tension", shot="Wide over the roofs, panning with the silhouette."),
+ "wide open night sky with large full moon above nipa palm thatched roofs of small bamboo stilt huts, tropical jungle hills behind"+NIGHT, cam=(-.035,0,1.05,1.0), fx=["fog","creature:fly:0.24"], snd="tension", shot="Wide over the roofs, panning with the silhouette."),
 S("c3e",3,[("Ada yang bercerita tentang cahaya aneh, bergerak perlahan di antara pokok-pokok.","Some told of a strange light, moving slowly between the trees.",.7)],
  "dense dark rainforest at night, tall black tree trunks, thick fog between the trees, faint blue moonlight, nobody"+NIGHT, cam=(.035,0,1.0,1.04), fx=["fog","orb"], snd="tension", shot="Wide, lateral track. A dim glow passes behind the trunks."),
 S("c3f",3,[("Lorong kampung menjadi kosong. Tiada siapa berani membuka pintu.","The village paths emptied. No one dared to open a door.",.9)],
- "empty dirt path between rows of wooden stilt houses at night, shutters closed, moonlight and long shadows, fog, nobody"+NIGHT, cam=(0,0,1.0,1.12), fx=["fog"], snd="night", shot="Low angle, slow forward dolly down an empty lane."),
+ "narrow dirt footpath between small bamboo stilt huts with nipa palm thatched roofs at night, closed shutters, coconut palms, moonlight, fog, nobody"+NIGHT, cam=(0,0,1.0,1.12), fx=["fog"], snd="night", shot="Low angle, slow forward dolly down an empty lane."),
 # ---------------- CH4
 S("c4a",4,[("Mengapa ia keluar pada waktu malam? Jawapan orang tua-tua hanya satu. Darah.","Why did it come out at night? The elders had only one answer. Blood.",.8)],
- "dark wooden house on stilts beside jungle at night with a single warm lit window, heavy mist, full moon behind clouds"+NIGHT, cam=(.02,0,1.0,1.08), fx=["chapter","fog"], snd="tension", lead=4.2, shot="Wide, one lit window in the dark."),
+ "small single-storey bamboo hut on stilts with nipa palm thatched roof beside tropical jungle at night, one tiny warm lit window, heavy mist, full moon"+NIGHT, cam=(.02,0,1.0,1.08), fx=["chapter","fog"], snd="tension", lead=4.2, shot="Wide, one lit window in the dark."),
 S("c4b",4,[("Menurut cerita, Baabalan tertarik kepada wanita yang mengalami haid yang berat, dan wanita yang sedang bersalin.","In the stories, the Baabalan was drawn to women with heavy menstrual bleeding, and to women giving birth.",.6)],
  "warm oil lamp, folded clean cloths, a basin of water and a woven mat in a traditional wooden house at night, quiet preparation, still life, nobody", cam=(-.02,0,1.0,1.08), fx=["flicker","dust"], snd="indoor", shot="Still-life close-up of a birthing room prepared. No people shown."),
 S("c4c",4,[("Ia dikatakan berlegar di atas bumbung rumah tempat seorang bayi bakal dilahirkan.","It was said to hover above the roof of a house where a child was about to be born.",.9)],
- "thatched roof of a traditional wooden stilt house seen from below at night against big full moon and clouds, palm leaves"+NIGHT, cam=(0,.015,1.0,1.05), fx=["fog","creature:hover:0.27"], snd="tension", shot="Low angle up at the roof. The silhouette hangs, barely moving."),
+ "shaggy nipa palm thatched roof of a small bamboo stilt hut seen from below at night against a big full moon and clouds, coconut palm leaves"+NIGHT, cam=(0,.015,1.0,1.05), fx=["fog","creature:hover:0.27"], snd="tension", shot="Low angle up at the roof. The silhouette hangs, barely moving."),
 S("c4d",4,[("Lebih menakutkan lagi, ia dipercayai mampu mencapai ke dalam rumah melalui celah lantai dan dinding… untuk menghisap darah.","More frightening still, it was believed to reach inside the house, through gaps in the floor and walls… to drink the blood.",.8)],
  "extreme close-up of gaps between old bamboo slat floor boards, cold blue moonlight and mist rising from below, dark", cam=(.03,0,1.0,1.06), fx=["fog","shadowpass"], snd="tension", shot="Floor-level macro. A shadow slides beneath the slats."),
 S("c4e",4,[("Ini ialah cerita rakyat, bukan fakta perubatan.","This is folklore, not medical fact.",.5),
