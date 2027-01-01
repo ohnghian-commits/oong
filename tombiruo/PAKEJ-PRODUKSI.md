@@ -180,7 +180,7 @@ Tampal blok watak yang berkaitan **di hadapan** setiap prompt babak, tanpa mengu
 | 1:57 | Hentaman pada bayang keempat |
 | 2:19 | Suara Rizal melalui penapis telefon |
 | 2:26 | Muzik menaik hingga kemuncak |
-| 2:38 | **Muzik berhenti sepenuhnya**, kira-kira satu saat senyap |
+| 2:38 | **Muzik berhenti sepenuhnya**, kira-kira 0.6 saat senyap |
 | 2:39 | Hentaman, wajah Amir |
 | 2:42 | Lampu padam |
 | 2:58 | Bisikan terakhir |
