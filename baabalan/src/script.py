@@ -92,7 +92,7 @@ S("c4e",4,[("Ini ialah cerita rakyat, bukan fakta perubatan.","This is folklore,
 # ---------------- CH5
 S("c5a",5,[("Tetapi legenda ini menyimpan satu rahsia.","But the legend held a secret.",.5),
  ("Ketika kepala itu terbang, tubuhnya tertinggal. Tersembunyi. Tidak bernyawa. Menunggu.","While the head was flying, the body stayed behind. Hidden. Lifeless. Waiting.",.9)],
- "dark corner room of an old wooden house at night, a long shape completely covered by a woven blanket on a floor mat, moonlight through cracks, mosquito net, eerie stillness", cam=(-.02,0,1.0,1.1), fx=["chapter","dust"], snd="tension", lead=4.2, shot="Interior, creeping push toward a covered shape."),
+ "dark corner room of an old wooden house at night, a long shape completely covered by a woven blanket on a floor mat, moonlight through cracks, mosquito net, eerie stillness", cam=(-.02,0,1.07,1.0), fx=["chapter","dust"], snd="tension", lead=4.2, shot="Interior, slow pull back that reveals a covered shape."),
 S("c5b",5,[("Di situlah letak kelemahannya yang paling besar.","There lay its greatest weakness.",.5),
  ("Sesiapa yang menemui tubuh itu sebelum fajar, dipercayai mampu menghentikan Baabalan.","Whoever found that body before dawn was believed able to stop the Baabalan.",.7)],
  "three villagers seen from behind in silhouette walking on a jungle path at night, each holding up a burning bamboo torch with fire at the tip, warm orange glow, blue fog, 1960s rural Borneo", cam=(.03,0,1.0,1.07), fx=["fog","flickersoft"], snd="search", shot="Tracking from behind the torchlit search."),

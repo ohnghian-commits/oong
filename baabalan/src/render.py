@@ -87,7 +87,7 @@ def warp(i,u):
     mx=W/2+(gx-W/2)/zz-dx*W*k*(d-.45)*1.1-dx*W*k*.35; my=H/2+(gy-H/2)/zz-dy*H*k*(d-.45)*1.1-dy*H*k*.35
     MX=cv2.resize(mx,(W,H)); MY=cv2.resize(my,(W,H))
     f=cv2.remap(im,MX,MY,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT_101).astype(np.float32)/255
-    return f,cv2.remap(d,mx/2,my/2,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE),cv2.remap(wm,mx,my,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
+    return f,cv2.remap(d,mx/2,my/2,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE),cv2.remap(wm,MX,MY,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)[...,None]
 # ---------- the creature: silhouette only; hair, head, trailing viscera, swaying
 CW,CH=1040,1100   # head centre sits at x=370 (or mirrored)
 PROFILE=np.array([(372,108),(318,113),(276,138),(256,172),(250,200),(257,216),(243,240),(228,262),(236,271),(250,274),(241,287),(249,295),(243,308),(255,319),(249,338),(262,355),(290,358),(322,350),(334,368),(338,430),(400,436),(412,370),(440,318),(466,262),(472,200),(448,142),(412,116)],np.float32)
@@ -147,7 +147,7 @@ def do_creature(f,mode,sz,t,D,lead,d):
     if mode=="last": v=(t-D+5.5)/5.0; return paste(f,(W*(.98-.5*v),H*(.24-.06*v)+bob*.3),h,t,.8,.8*sm(v*5)*sm((1-v)*3),.7) if 0<v<1 else f
     return f
 # ---------- map
-LON0,LON1,LAT0,LAT1=80,140,-14,19.75; MW,MH=3840,2160
+LON0,LON1,LAT0,LAT1=80,140,-14,28; MW,MH=3840,2688
 def proj(lo,la): return (lo-LON0)/(LON1-LON0)*MW,(LAT1-la)/(LAT1-LAT0)*MH
 LAB=[("BAABALAN","Borneo Utara",116.9,5.6,0,"bersendirian",1),("BALAN-BALAN","Sabah",116.9,5.6,1,"Balan",1),("PENANGGALAN","Semenanjung Malaysia",102.3,4.3,1,"Penanggalan",-1),
  ("MANANANGGAL","Filipina",121.2,15.6,2,"Manananggal",1),("WAKWAK","Filipina",124.2,10.6,2,"Wakwak",1),("LEYAK","Bali",115.15,-8.4,3,"Leyak",1),("KUYANG","Kalimantan",114.0,-1.2,3,"Kuyang",1),
