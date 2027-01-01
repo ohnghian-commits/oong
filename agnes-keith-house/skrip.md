@@ -2,6 +2,8 @@
 
 Dokumentari seram sejarah · Bahasa Melayu · 4:00 · 9:16 (1080 × 1920)
 
+> **Nota:** video siap berdurasi 4:10 kerana masa syot mengikut tempo narator sebenar. Masa dalam skrip ini ialah rancangan asal; `sari-kata.srt` mengikut video siap.
+
 ## Tetapan untuk semua syot
 
 **Suara narator:** lelaki dewasa, rendah, tenang. Jangan "berlakon seram"; baca seperti membaca laporan. Tanda "…" bermaksud jeda sekitar satu saat.
