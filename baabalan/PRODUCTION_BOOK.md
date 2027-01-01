@@ -8,7 +8,7 @@ Running time 08:54.5 · 1920×1080 · 24 fps · 49 shots
 
 **Continuity for every AI prompt:** 16:9, 24 fps, 1960s North Borneo, thatched or plank stilt houses, cotton shirts and sarongs, kerosene light only. Amber interiors, deep green jungle, dark blue night, natural gold sunrise. The creature is only ever a silhouette.
 
-**Negative prompt for every shot:** modern building, car, road, concrete, electric light, power lines, smartphone, plastic, text, watermark, logo, cartoon, anime, painting, cgi, deformed, extra limbs, extra fingers, gore, blood, oversaturated
+**Negative prompt for every shot:** chimney, two storey, western house, glass window, light bulb, hoodie, modern building, car, road, concrete, electric light, power lines, smartphone, plastic, text, watermark, logo, cartoon, anime, painting, cgi, deformed, extra limbs, extra fingers, gore, blood, oversaturated
 
 ## Opening hook
 
@@ -86,9 +86,9 @@ Running time 08:54.5 · 1920×1080 · 24 fps · 49 shots
 
 ### Scene 7 · 00:59.2 – 01:09.2
 
-- **Visual:** Close-up of an old kerosene lamp burning with warm flame on a wooden table inside a dark traditional wooden house, rough plank wall
+- **Visual:** Close-up of one antique oil lantern with a small orange fire flame on a cotton wick behind soot-stained glass, on a wooden table, dark plank wall, candlelight glow
 - **Camera:** Close-up, eye level, gentle push-in on the flame.
-- **AI video prompt:** close-up of an old kerosene lamp burning with warm flame on a wooden table inside a dark traditional wooden house, rough plank wall. Close-up, eye level, gentle push-in on the flame. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
+- **AI video prompt:** close-up of one antique oil lantern with a small orange fire flame on a cotton wick behind soot-stained glass, on a wooden table, dark plank wall, candlelight glow. Close-up, eye level, gentle push-in on the flame. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
 - **Sound:** Lamp-flame crackle, muffled insects, wooden creaks
 
 | Narration (Bahasa Melayu) | English subtitle |
@@ -97,9 +97,9 @@ Running time 08:54.5 · 1920×1080 · 24 fps · 49 shots
 
 ### Scene 8 · 01:09.2 – 01:17.9
 
-- **Visual:** Villagers in cotton shirts and sarongs seen from behind walking home on a dirt path carrying woven back baskets, 1960s rural Borneo, wooden stilt houses, dusk light
+- **Visual:** Villagers in cotton shirts and sarongs seen from behind walking home on a jungle dirt path carrying woven back baskets, 1960s rural Borneo, thatched stilt houses, dusk light, clear sky
 - **Camera:** Medium wide from behind, following the villagers.
-- **AI video prompt:** villagers in cotton shirts and sarongs seen from behind walking home on a dirt path carrying woven back baskets, 1960s rural Borneo, wooden stilt houses, dusk light. Medium wide from behind, following the villagers. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
+- **AI video prompt:** villagers in cotton shirts and sarongs seen from behind walking home on a jungle dirt path carrying woven back baskets, 1960s rural Borneo, thatched stilt houses, dusk light, clear sky. Medium wide from behind, following the villagers. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
 - **Sound:** Early crickets, a few last birds, sparse gong-row notes
 
 | Narration (Bahasa Melayu) | English subtitle |
@@ -160,9 +160,9 @@ Running time 08:54.5 · 1920×1080 · 24 fps · 49 shots
 
 ### Scene 13 · 02:06.5 – 02:16.6
 
-- **Visual:** Lone person seen from behind in plain 1960s rural clothing and straw hat walking along a village path between wooden stilt houses, afternoon light, long shadow
+- **Visual:** One single solitary man alone, seen from behind, conical woven hat, cotton shirt and batik sarong, walking on an empty tropical village path, coconut palms, wooden stilt houses, long shadow
 - **Camera:** Medium wide from behind. Identity never shown.
-- **AI video prompt:** lone person seen from behind in plain 1960s rural clothing and straw hat walking along a village path between wooden stilt houses, afternoon light, long shadow. Medium wide from behind. Identity never shown. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
+- **AI video prompt:** one single solitary man alone, seen from behind, conical woven hat, cotton shirt and batik sarong, walking on an empty tropical village path, coconut palms, wooden stilt houses, long shadow. Medium wide from behind. Identity never shown. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
 - **Sound:** Birdsong, light wind, gentle gong-row and reed
 
 | Narration (Bahasa Melayu) | English subtitle |
@@ -171,9 +171,9 @@ Running time 08:54.5 · 1920×1080 · 24 fps · 49 shots
 
 ### Scene 14 · 02:16.6 – 02:27.1
 
-- **Visual:** Close-up from behind of a person's shoulders with a faded woven cloth scarf wrapped around the neck, face not visible, dim wooden house interior, side light
-- **Camera:** Close-up on the cloth, from behind. Shallow focus.
-- **AI video prompt:** close-up from behind of a person's shoulders with a faded woven cloth scarf wrapped around the neck, face not visible, dim wooden house interior, side light. Close-up on the cloth, from behind. Shallow focus. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
+- **Visual:** Close-up of a faded dark red checkered cotton scarf cloth hanging from a wooden peg on an old bamboo wall, dim hut interior, side light from a window, deep shadows, nobody
+- **Camera:** Close-up on a neck cloth hanging on a peg. No person shown.
+- **AI video prompt:** close-up of a faded dark red checkered cotton scarf cloth hanging from a wooden peg on an old bamboo wall, dim hut interior, side light from a window, deep shadows, nobody. Close-up on a neck cloth hanging on a peg. No person shown. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
 - **Sound:** Drone, sparse gong-row motif, flame crackle
 
 | Narration (Bahasa Melayu) | English subtitle |
@@ -211,9 +211,9 @@ Running time 08:54.5 · 1920×1080 · 24 fps · 49 shots
 
 ### Scene 17 · 02:51.5 – 02:58.6
 
-- **Visual:** Old isolated wooden stilt house at the edge of black jungle at night, no lights, dark open doorway, moonlight, ominous, fog, moonlit night, deep blue darkness, mist
+- **Visual:** Abandoned unlit black wooden stilt hut with thatched roof at the edge of jungle at night, pitch black windows and doorway, ominous silhouette, fog, moonlit night, deep blue darkness, mist
 - **Camera:** Low angle, creeping push toward the black doorway.
-- **AI video prompt:** old isolated wooden stilt house at the edge of black jungle at night, no lights, dark open doorway, moonlight, ominous, fog, moonlit night, deep blue darkness, mist. Low angle, creeping push toward the black doorway. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
+- **AI video prompt:** abandoned unlit black wooden stilt hut with thatched roof at the edge of jungle at night, pitch black windows and doorway, ominous silhouette, fog, moonlit night, deep blue darkness, mist. Low angle, creeping push toward the black doorway. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
 - **Sound:** Deep drone, high dissonant strings, slow heartbeat pulse, insects fall away
 
 | Narration (Bahasa Melayu) | English subtitle |
@@ -222,9 +222,9 @@ Running time 08:54.5 · 1920×1080 · 24 fps · 49 shots
 
 ### Scene 18 · 02:58.6 – 03:09.5
 
-- **Visual:** Pale moonlight shining through gaps of a dark wooden plank wall inside an empty old house, dust and mist in the light beams, nearly black, nobody. In frame: a dark silhouette of a head with trailing organs rises through the moonbeams
+- **Visual:** Inside an empty dark bamboo hut at night, open window in the centre with bright blue moonlit mist outside, light beams falling on the plank floor, black walls, nobody. In frame: a dark silhouette of a head with trailing organs rises through the moonbeams
 - **Camera:** Interior, locked. A shadow rises through the moonbeams.
-- **AI video prompt:** pale moonlight shining through gaps of a dark wooden plank wall inside an empty old house, dust and mist in the light beams, nearly black, nobody; a dark silhouette of a head with trailing organs rises through the moonbeams. Interior, locked. A shadow rises through the moonbeams. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
+- **AI video prompt:** inside an empty dark bamboo hut at night, open window in the centre with bright blue moonlit mist outside, light beams falling on the plank floor, black walls, nobody; a dark silhouette of a head with trailing organs rises through the moonbeams. Interior, locked. A shadow rises through the moonbeams. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
 - **Sound:** Deep drone, high dissonant strings, slow heartbeat pulse, insects fall away
 
 | Narration (Bahasa Melayu) | English subtitle |
@@ -234,9 +234,9 @@ Running time 08:54.5 · 1920×1080 · 24 fps · 49 shots
 
 ### Scene 19 · 03:09.5 – 03:14.3
 
-- **Visual:** Looking over rooftops of thatched wooden stilt houses toward jungle and large low full moon at night, wide open sky, moonlit night, deep blue darkness, mist. In frame: the silhouette flies over the rooftops
+- **Visual:** Wide open night sky with large full moon above nipa palm thatched roofs of small bamboo stilt huts, tropical jungle hills behind, moonlit night, deep blue darkness, mist. In frame: the silhouette flies over the rooftops
 - **Camera:** Wide over the roofs, panning with the silhouette.
-- **AI video prompt:** looking over rooftops of thatched wooden stilt houses toward jungle and large low full moon at night, wide open sky, moonlit night, deep blue darkness, mist; the silhouette flies over the rooftops. Wide over the roofs, panning with the silhouette. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
+- **AI video prompt:** wide open night sky with large full moon above nipa palm thatched roofs of small bamboo stilt huts, tropical jungle hills behind, moonlit night, deep blue darkness, mist; the silhouette flies over the rooftops. Wide over the roofs, panning with the silhouette. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
 - **Sound:** Deep drone, high dissonant strings, slow heartbeat pulse, insects fall away
 
 | Narration (Bahasa Melayu) | English subtitle |
@@ -256,9 +256,9 @@ Running time 08:54.5 · 1920×1080 · 24 fps · 49 shots
 
 ### Scene 21 · 03:21.0 – 03:28.1
 
-- **Visual:** Empty dirt path between rows of wooden stilt houses at night, shutters closed, moonlight and long shadows, fog, nobody, moonlit night, deep blue darkness, mist
+- **Visual:** Narrow dirt footpath between small bamboo stilt huts with nipa palm thatched roofs at night, closed shutters, coconut palms, moonlight, fog, nobody, moonlit night, deep blue darkness, mist
 - **Camera:** Low angle, slow forward dolly down an empty lane.
-- **AI video prompt:** empty dirt path between rows of wooden stilt houses at night, shutters closed, moonlight and long shadows, fog, nobody, moonlit night, deep blue darkness, mist. Low angle, slow forward dolly down an empty lane. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
+- **AI video prompt:** narrow dirt footpath between small bamboo stilt huts with nipa palm thatched roofs at night, closed shutters, coconut palms, moonlight, fog, nobody, moonlit night, deep blue darkness, mist. Low angle, slow forward dolly down an empty lane. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
 - **Sound:** Night insects and crickets, wind in leaves, low drone
 
 | Narration (Bahasa Melayu) | English subtitle |
@@ -271,9 +271,9 @@ Running time 08:54.5 · 1920×1080 · 24 fps · 49 shots
 
 ### Scene 22 · 03:28.1 – 03:40.9
 
-- **Visual:** Dark wooden house on stilts beside jungle at night with a single warm lit window, heavy mist, full moon behind clouds, moonlit night, deep blue darkness, mist
+- **Visual:** Small single-storey bamboo hut on stilts with nipa palm thatched roof beside tropical jungle at night, one tiny warm lit window, heavy mist, full moon, moonlit night, deep blue darkness, mist
 - **Camera:** Wide, one lit window in the dark.
-- **AI video prompt:** dark wooden house on stilts beside jungle at night with a single warm lit window, heavy mist, full moon behind clouds, moonlit night, deep blue darkness, mist. Wide, one lit window in the dark. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
+- **AI video prompt:** small single-storey bamboo hut on stilts with nipa palm thatched roof beside tropical jungle at night, one tiny warm lit window, heavy mist, full moon, moonlit night, deep blue darkness, mist. Wide, one lit window in the dark. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
 - **Sound:** Deep drone, high dissonant strings, slow heartbeat pulse, insects fall away
 - **On-screen text:** BAB 4 / MEMBURU DARAH / The Hunt for Blood
 
@@ -294,9 +294,9 @@ Running time 08:54.5 · 1920×1080 · 24 fps · 49 shots
 
 ### Scene 24 · 03:49.6 – 03:56.9
 
-- **Visual:** Thatched roof of a traditional wooden stilt house seen from below at night against big full moon and clouds, palm leaves, moonlit night, deep blue darkness, mist. In frame: the silhouette hovers above the roof
+- **Visual:** Shaggy nipa palm thatched roof of a small bamboo stilt hut seen from below at night against a big full moon and clouds, coconut palm leaves, moonlit night, deep blue darkness, mist. In frame: the silhouette hovers above the roof
 - **Camera:** Low angle up at the roof. The silhouette hangs, barely moving.
-- **AI video prompt:** thatched roof of a traditional wooden stilt house seen from below at night against big full moon and clouds, palm leaves, moonlit night, deep blue darkness, mist; the silhouette hovers above the roof. Low angle up at the roof. The silhouette hangs, barely moving. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
+- **AI video prompt:** shaggy nipa palm thatched roof of a small bamboo stilt hut seen from below at night against a big full moon and clouds, coconut palm leaves, moonlit night, deep blue darkness, mist; the silhouette hovers above the roof. Low angle up at the roof. The silhouette hangs, barely moving. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
 - **Sound:** Deep drone, high dissonant strings, slow heartbeat pulse, insects fall away
 
 | Narration (Bahasa Melayu) | English subtitle |
@@ -316,9 +316,9 @@ Running time 08:54.5 · 1920×1080 · 24 fps · 49 shots
 
 ### Scene 26 · 04:06.9 – 04:21.3
 
-- **Visual:** Silhouettes of family members in shirts and sarongs sitting and waiting quietly on the veranda of a wooden stilt house at night, warm lamp light from doorway, anxious mood
+- **Visual:** Family in cotton shirts and sarongs sitting quietly on the bamboo veranda of a small thatched stilt hut at night, seen from behind in silhouette, warm orange firelight glowing from the doorway, color photograph
 - **Camera:** Medium wide, family waiting. Slow push-in.
-- **AI video prompt:** silhouettes of family members in shirts and sarongs sitting and waiting quietly on the veranda of a wooden stilt house at night, warm lamp light from doorway, anxious mood. Medium wide, family waiting. Slow push-in. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
+- **AI video prompt:** family in cotton shirts and sarongs sitting quietly on the bamboo veranda of a small thatched stilt hut at night, seen from behind in silhouette, warm orange firelight glowing from the doorway, color photograph. Medium wide, family waiting. Slow push-in. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
 - **Sound:** Lamp-flame crackle, muffled insects, wooden creaks
 
 | Narration (Bahasa Melayu) | English subtitle |
@@ -345,9 +345,9 @@ Running time 08:54.5 · 1920×1080 · 24 fps · 49 shots
 
 ### Scene 28 · 04:38.8 – 04:49.6
 
-- **Visual:** Villagers holding flaming torches walking through dark jungle at night, silhouettes from behind, warm fire light in blue fog, 1960s rural Southeast Asia
+- **Visual:** Three villagers seen from behind in silhouette walking on a jungle path at night, each holding up a burning bamboo torch with fire at the tip, warm orange glow, blue fog, 1960s rural Borneo
 - **Camera:** Tracking from behind the torchlit search.
-- **AI video prompt:** villagers holding flaming torches walking through dark jungle at night, silhouettes from behind, warm fire light in blue fog, 1960s rural Southeast Asia. Tracking from behind the torchlit search. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
+- **AI video prompt:** three villagers seen from behind in silhouette walking on a jungle path at night, each holding up a burning bamboo torch with fire at the tip, warm orange glow, blue fog, 1960s rural Borneo. Tracking from behind the torchlit search. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
 - **Sound:** Heartbeat pulse, torch crackle, footsteps, rising strings
 
 | Narration (Bahasa Melayu) | English subtitle |
@@ -368,9 +368,9 @@ Running time 08:54.5 · 1920×1080 · 24 fps · 49 shots
 
 ### Scene 30 · 04:57.7 – 05:10.9
 
-- **Visual:** Empty woven sleeping mat and disturbed blanket on the plank floor of a dark old wooden house, moonlight from an open window, nobody
+- **Visual:** Empty woven sleeping mat and crumpled blanket on the bamboo floor of a dark thatched hut at night, small square open window hole without glass, moonlight beam, nobody
 - **Camera:** High angle on the disturbed mat. A shadow crosses the window light.
-- **AI video prompt:** empty woven sleeping mat and disturbed blanket on the plank floor of a dark old wooden house, moonlight from an open window, nobody. High angle on the disturbed mat. A shadow crosses the window light. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
+- **AI video prompt:** empty woven sleeping mat and crumpled blanket on the bamboo floor of a dark thatched hut at night, small square open window hole without glass, moonlight beam, nobody. High angle on the disturbed mat. A shadow crosses the window light. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
 - **Sound:** Deep drone, high dissonant strings, slow heartbeat pulse, insects fall away
 
 | Narration (Bahasa Melayu) | English subtitle |
@@ -469,9 +469,9 @@ Running time 08:54.5 · 1920×1080 · 24 fps · 49 shots
 
 ### Scene 38 · 06:18.8 – 06:30.2
 
-- **Visual:** Cozy traditional wooden stilt house at night with warm golden lamp light in windows, surrounded by dark jungle, fireflies, peaceful, moonlit night, deep blue darkness, mist
+- **Visual:** Small single-storey bamboo hut on stilts with nipa palm thatched roof in a jungle clearing at night, one window glowing warm golden, coconut palms, fireflies, peaceful, moonlit night, deep blue darkness, mist
 - **Camera:** Wide exterior, push toward the warm window.
-- **AI video prompt:** cozy traditional wooden stilt house at night with warm golden lamp light in windows, surrounded by dark jungle, fireflies, peaceful, moonlit night, deep blue darkness, mist. Wide exterior, push toward the warm window. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
+- **AI video prompt:** small single-storey bamboo hut on stilts with nipa palm thatched roof in a jungle clearing at night, one window glowing warm golden, coconut palms, fireflies, peaceful, moonlit night, deep blue darkness, mist. Wide exterior, push toward the warm window. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
 - **Sound:** Night insects and crickets, wind in leaves, low drone
 - **On-screen text:** BAB 7 / BAABALAN ZAMAN KANAK-KANAK KAMI / The Baabalan of Our Childhood
 
@@ -481,9 +481,9 @@ Running time 08:54.5 · 1920×1080 · 24 fps · 49 shots
 
 ### Scene 39 · 06:30.2 – 06:39.2
 
-- **Visual:** Elderly Malaysian grandmother in long sleeved blouse and batik sarong telling a story to four small children in 1960s cotton shirts and shorts, sitting on woven mat around an oil lamp, dark wooden house interior at night, warm amber light
+- **Visual:** Bright burning oil lamp with orange flame on a woven mat in the centre, elderly Malaysian grandmother in blouse and batik sarong telling a story to three small children in 1960s cotton shirts sitting around the lamp, dark bamboo hut at night, warm amber light
 - **Camera:** Medium wide, warm interior, slow push-in.
-- **AI video prompt:** elderly Malaysian grandmother in long sleeved blouse and batik sarong telling a story to four small children in 1960s cotton shirts and shorts, sitting on woven mat around an oil lamp, dark wooden house interior at night, warm amber light. Medium wide, warm interior, slow push-in. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
+- **AI video prompt:** bright burning oil lamp with orange flame on a woven mat in the centre, elderly Malaysian grandmother in blouse and batik sarong telling a story to three small children in 1960s cotton shirts sitting around the lamp, dark bamboo hut at night, warm amber light. Medium wide, warm interior, slow push-in. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
 - **Sound:** Warm strings, free-reed breaths (sompoton-inspired), flame crackle
 
 | Narration (Bahasa Melayu) | English subtitle |
@@ -515,9 +515,9 @@ Running time 08:54.5 · 1920×1080 · 24 fps · 49 shots
 
 ### Scene 42 · 07:02.6 – 07:23.9
 
-- **Visual:** Close-up of weathered hands of an elderly grandmother holding a small child's hands in warm oil lamp light, woven sarong fabric, tender
-- **Camera:** Close-up on joined hands, slow push-in.
-- **AI video prompt:** close-up of weathered hands of an elderly grandmother holding a small child's hands in warm oil lamp light, woven sarong fabric, tender. Close-up on joined hands, slow push-in. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
+- **Visual:** Elderly Malaysian grandmother in batik sarong embracing her small grandson beside an oil lamp, seen from the side, dark bamboo hut at night, warm amber light, tender
+- **Camera:** Close side angle on grandmother and child, slow push-in.
+- **AI video prompt:** elderly Malaysian grandmother in batik sarong embracing her small grandson beside an oil lamp, seen from the side, dark bamboo hut at night, warm amber light, tender. Close side angle on grandmother and child, slow push-in. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
 - **Sound:** Warm strings, free-reed breaths (sompoton-inspired), flame crackle
 
 | Narration (Bahasa Melayu) | English subtitle |
@@ -578,9 +578,9 @@ Running time 08:54.5 · 1920×1080 · 24 fps · 49 shots
 
 ### Scene 47 · 08:12.8 – 08:25.4
 
-- **Visual:** Silhouette of an elderly person and a small child standing together on the veranda of a wooden stilt house watching the sunset over jungle hills, orange and purple sky
+- **Visual:** Silhouette from behind of an old man and a small child standing on a bamboo veranda looking at jungle hills after sunset, plain orange and purple dusk sky with clouds
 - **Camera:** Medium wide from behind, silhouettes at sunset.
-- **AI video prompt:** silhouette of an elderly person and a small child standing together on the veranda of a wooden stilt house watching the sunset over jungle hills, orange and purple sky. Medium wide from behind, silhouettes at sunset. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
+- **AI video prompt:** silhouette from behind of an old man and a small child standing on a bamboo veranda looking at jungle hills after sunset, plain orange and purple dusk sky with clouds. Medium wide from behind, silhouettes at sunset. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
 - **Sound:** Warm strings, gong-row motif, slow fade to silence
 
 | Narration (Bahasa Melayu) | English subtitle |
@@ -591,9 +591,9 @@ Running time 08:54.5 · 1920×1080 · 24 fps · 49 shots
 
 ### Scene 48 · 08:25.4 – 08:39.5
 
-- **Visual:** Last light after sunset over black jungle hills, one small wooden stilt house with a single warm lit window, deep blue sky, first stars, mist. In frame: a tiny, ambiguous shape crosses the sky
+- **Visual:** Small single-storey bamboo hut on stilts with thatched roof, one window glowing warm, on a jungle hillside at blue hour after sunset, smooth clear deep blue sky with orange glow on the horizon, mist in valley. In frame: a tiny, ambiguous shape crosses the sky
 - **Camera:** Wide, very slow push-in on the one lit window. Something small crosses the sky.
-- **AI video prompt:** last light after sunset over black jungle hills, one small wooden stilt house with a single warm lit window, deep blue sky, first stars, mist; a tiny, ambiguous shape crosses the sky. Wide, very slow push-in on the one lit window. Something small crosses the sky. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
+- **AI video prompt:** small single-storey bamboo hut on stilts with thatched roof, one window glowing warm, on a jungle hillside at blue hour after sunset, smooth clear deep blue sky with orange glow on the horizon, mist in valley; a tiny, ambiguous shape crosses the sky. Wide, very slow push-in on the one lit window. Something small crosses the sky. 1960s documentary film still, 35mm photograph, photorealistic, cinematic lighting, atmospheric
 - **Sound:** Warm strings, gong-row motif, slow fade to silence
 
 | Narration (Bahasa Melayu) | English subtitle |

@@ -134,7 +134,7 @@ def paste(f,cxy,h,t,drift,op,blur,tint=(.05,.035,.03),rimc=(.42,.30,.24),occ=Non
     f[ya:yb,xa:xb]=f[ya:yb,xa:xb]*(1-ia)+np.array(tint,np.float32)*ia+ir*np.array(rimc,np.float32)*.55
     if eyes:
         for sx in(0,):                                   # one faint glint at the eye of the profile
-            ex,ey=cxy[0]-np.sign(drift or 1)*h*(370-272)/CH,cxy[1]+h*(222/CH-.35); q=np.exp(-((gx-ex)**2+(gy-ey)**2)/(2*(h*.0075)**2)); f=f+cv2.resize(q,(W,H))[...,None]*np.array([.05,.10,.55],np.float32)*eyes
+            ex,ey=cxy[0]-np.sign(drift or 1)*h*(370-298)/CH,cxy[1]+h*(222/CH-.35); q=np.exp(-((gx-ex)**2+(gy-ey)**2)/(2*(h*.0075)**2)); f=f+cv2.resize(q,(W,H))[...,None]*np.array([.05,.10,.55],np.float32)*eyes
     return f
 def do_creature(f,mode,sz,t,D,lead,d):
     u=t/D; h=sz*H; bob=12*np.sin(t*1.3)
