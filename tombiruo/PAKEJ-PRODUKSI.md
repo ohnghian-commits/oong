@@ -191,9 +191,9 @@ Narator: perlahan dan garau. Lebih laju pada Babak 4. Jeda sebelum 2:33 dan 2:39
 
 Fail siap: `thumbnail.jpg` (1280 × 720).
 
-- **Kiri:** wajah Amir, separuh dalam bayang. **Kanan:** siluet Tombiruo dalam kabus.
-- **Teks:** "DIA BUKAN JOHAN". Ia menjual misteri tanpa membocorkan wajah sebenar.
-- **Jangan** letakkan dua wajah Amir pada thumbnail, kerana itu twistnya.
+- **Kiri:** "Johan" membelakangi kamera, wajah dalam gelap. **Kanan:** siluet Tombiruo dalam kabus.
+- **Teks:** "DIA BUKAN JOHAN". Penonton terus bertanya: kalau bukan Johan, siapa?
+- **Jangan** letakkan wajah Amir pada thumbnail, kerana itu twistnya.
 
 ## 9. Tajuk YouTube
 
