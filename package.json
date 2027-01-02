@@ -1,0 +1,16 @@
+{
+  "name": "wiggle-pals",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --format=iife --loader:.woff2=dataurl --outfile=build/bundle.js",
+    "audio": "python3 src/audio.py build/audio.wav",
+    "render": "npm run build && npm run audio && node src/render.cjs"
+  },
+  "devDependencies": {
+    "@fontsource/baloo-2": "^6.0.3",
+    "@fontsource/luckiest-guy": "^6.0.0",
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}
