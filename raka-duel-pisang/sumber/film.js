@@ -94,7 +94,7 @@ function overlay(t,l,cut,ct){
   if(tag==2){step('1','TANAM DENGAN BENAR',GR,op);tg('Kompos',V(0,.5,0),-300,-20,YEL,at(.08));const k=at(.66);if(k)chip('Air jangan menggenang',540,440,BL,k,50)}
   if(l.shot=='b_tidur')banner('TANCAP, TINGGAL, TIDUR!',at(.35),70);
   if(tag==3){step('2','ATUR ANAKAN',GR,op);const k=at(.36),n=at(.66);if(k)chip('1 induk + 1–2 penerus',540,440,YEL,k,52);if(n)chip('Umurnya berbeda',540,540,GR,n,48)}
-  if(tag==4){step('2','SEMUA DIBIARKAN',RD,op);[['Air',.44,BL,250],['Hara',.52,YEL,540],['Cahaya',.60,OR,830]].forEach(m=>{const k=at(m[1]);if(k)chip('Berebut '+m[0].toLowerCase(),m[3],440,m[2],k,40)});const k=at(.78);if(k)chip('Tandan bisa lebih kecil',540,1650,RD,k,52)}
+  if(tag==4){step('2','SEMUA DIBIARKAN',RD,op);[['Air',.44,BL,195],['Hara',.52,YEL,490],['Cahaya',.60,OR,835]].forEach(m=>{const k=at(m[1]);if(k)chip('Berebut '+m[0].toLowerCase(),m[3],440,m[2],k,38)});const k=at(.78);if(k)chip('Tandan bisa lebih kecil',540,1650,RD,k,52)}
   if(tag==5){tg('INDUK',V(0,1.5,.1),-205,0,YEL,at(.02),54);tg('ANAK',V(.36,.75,.16),200,0,GR,at(.34),54);tg('CUCU',V(-.32,.45,.24),-165,0,BL,at(.68),54);step('2','SATU KELUARGA',GR,1)}
   if(l.shot=='b_rt')banner('CALON KETUA RT?!',at(.55),84);
   if(tag==6){step('3','RAWAT DAUN',GR,op);const k=at(.14),n=at(.60);if(k)chip('✗ Daun kering & sakit',540,440,OR,k,50);if(n)chip('✓ Daun hijau dipertahankan',540,540,GR,n,48)}
