@@ -1,0 +1,14 @@
+import json,re,sys
+D=sys.argv[1];tl=json.load(open('timeline.json'));L=tl['lines']
+VIS={'h_laugh': 'Raka memangkas ranting, Bambang datang tertawa. Papan: POHON KOK DIPOTONG?!', 'h_habis': 'Bambang mengejek. Papan: BUAHNYA HABIS?!', 'h_raka': 'Raka tenang memegang gunting. Teks: INI RAHASIA BUAH BERKUALITAS!', 's_pilih': 'Empat jenis cabang disorot lalu dipotong satu per satu', 's_dua': 'Dua pohon berdampingan: rimbun dan teratur', 'b_kumis': 'Bambang memegang kumisnya', 'r_bantu': 'Raka menjelaskan', 's_gelap': 'Cahaya tertahan tajuk rimbun, lalu bagian dalam yang gelap', 's_terang': 'Sebelum dan sesudah: cabang berlebih jatuh, cahaya masuk', 's_foto': 'Daun menerima cahaya, air, dan CO₂; gula mengalir ke seluruh pohon dan buah', 'r_imbang': 'Raka merentangkan tangan', 's_lembap': 'Hujan, tajuk rimbun lama basah, bercak muncul di daun', 's_angin': 'Angin terhalang di pohon rimbun, mengalir di pohon terbuka', 'b_sehat': 'Bambang mulai paham', 'r_betul': 'Raka mengacungkan jempol', 's_vg': 'Tunas daun di kiri, bunga dan buah di kanan', 's_tunas': 'Ujung dahan dipotong, tunas baru tumbuh, berbunga, lalu berbuah', 'b_gundul': 'Bambang bersemangat. Papan: DIGUNDULI SAJA?!', 's_berat': 'Raka terkejut, lalu pohon selektif dibandingkan dengan pohon yang dipangkas terlalu berat', 'r_tahu': 'Raka menunjuk cabang kepada Bambang', 's_gunting': 'Dekat: cabang mati dan sakit dipotong', 'b_malu': 'Bambang menggaruk kepala', 'r_beda': 'Raka menjelaskan jenis, umur, fase', 'b_gergaji': 'Bambang mengangkat gergaji. Papan: GERGAJI TERBESAR?!', 'r_siap': 'Raka mencegah, lalu keduanya tertawa', 'end_drone': 'Kamera naik di atas kebun, lalu pohon yang terawat', 'end_pose': 'Pose penutup, teks akhir, dan keterangan konten independen'}
+WHO=dict(B='Juragan Bambang',R='Raka',N='Narator');T=['HOOK','APA ITU PRUNING?','CAHAYA MATAHARI','SIRKULASI UDARA','TUNAS, BUNGA, DAN BUAH','BAMBANG MULAI MALU','PENUTUP']
+m=lambda t:f"{int(t)//60}:{int(t)%60:02d}"
+o=["# RAKA MEMANGKAS POHON, JURAGAN BAMBANG MENGEJEK! INI RAHASIA BUAH BERKUALITAS","",f"Serial Raka dan Juragan Bambang. Animasi 3D, 9:16, 1080 × 1920, durasi {int(tl['dur'])//60} menit {int(tl['dur'])%60} detik. Kata tebal tampil kuning di subtitle.",""]
+E=[0]+tl['ends']+[tl['dur']]
+for s in range(7):
+    o+=["",f"## BABAK {s+1}: {T[s]} ({m(E[s])}–{m(E[s+1])})","","| Waktu | Visual | Tokoh | Dialog |","|---|---|---|---|"]
+    o+=[f"| {m(l['t0'])} | {VIS[l['shot']]} | {WHO[l['who']]} | {re.sub(r'[*]([^*]+)[*]',r'**\1**',l['sub'])} |" for l in L if l['s']==s+1]
+o+=["",open('sumber.md').read()]
+open(D+'/naskah.md','w').write('\n'.join(o))
+f=lambda t:"%02d:%02d:%02d,%03d"%(t//3600,t%3600//60,t%60,round(t%1*1000)%1000)
+open(D+'/subtitle.srt','w').write('\n'.join(f"{i+1}\n{f(l['t0'])} --> {f(l['t1'])}\n{l['sub'].replace('*','')}\n" for i,l in enumerate(L)))
