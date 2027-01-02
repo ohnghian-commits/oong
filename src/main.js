@@ -33,15 +33,15 @@ window.frame = (T, thumb) => {
     cam.position.set(c.p[0] + Math.sin(t * 71) * k, c.p[1] + Math.cos(t * 83) * k, c.p[2]); cam.lookAt(c.l[0] + Math.sin(t * 71) * k, c.l[1], c.l[2]); R.render(scene, cam); x.drawImage(R.domElement, 0, 0);
     const v = x.createRadialGradient(W / 2, H / 2, H * 0.55, W / 2, H / 2, H * 1.15); v.addColorStop(0, 'rgba(40,10,60,0)'); v.addColorStop(1, 'rgba(40,10,60,.2)'); x.fillStyle = v; x.fillRect(0, 0, W, H);
     if (!thumb) for (const [t0, str, fx, fy, c2, d] of s.sfx || []) if (t >= t0 && t < t0 + d) { const q = back(0, 0.16, t - t0), a = 1 - ss(d - 0.2, d, t - t0); word(str, W * fx, H * fy, str === str.toLowerCase() ? 110 : 190, c2, { sc: q * (1 + 0.04 * Math.sin((t - t0) * 40) * (1 - (t - t0) / d)), rot: -0.09, a }); }
-    if (S.id === 'title' && !thumb) { word('ZURI', W / 2, 150, 230, RB, { wave: (j) => ({ y: Math.sin(t * 5 + j) * 9, s: back(0.9 + j * 0.08, 1.3 + j * 0.08, t) }) }); word('& THE WIGGLE PALS', W / 2, 335, 112, '#fff3c4', { wave: (j) => ({ y: Math.sin(t * 5 + j * 0.6) * 6, s: back(1.5 + j * 0.03, 1.8 + j * 0.03, t) }) }); }
+    if (S.id === 'title' && !thumb) { word('ZURI', W / 2, 150, 230, RB, { wave: (j) => ({ y: Math.sin(t * 5 + j) * 9, s: back(0.9 + j * 0.08, 1.3 + j * 0.08, t) }) }); word('& THE WIGGLE PALS', W / 2, 335, 112, '#ffd21f', { wave: (j) => ({ y: Math.sin(t * 5 + j * 0.6) * 6, s: back(1.5 + j * 0.03, 1.8 + j * 0.03, t) }) }); }
     if (S.id === 'party' && t > 12.2 && !thumb) word('BYE-BYE!', W / 2, 160, 200, RB, { wave: (j) => ({ y: Math.sin(t * 6 + j) * 10, s: back(12.2 + j * 0.06, 12.6 + j * 0.06, t) }) });
   }
   if (iris < 1) {
-    x.save(); x.fillStyle = col; x.beginPath(); x.rect(0, 0, W, H); if (iris > 0) x.arc(W / 2, H / 2, iris * W * 0.62, 0, Math.PI * 2, true); x.fill('evenodd'); if (iris > 0) { x.lineWidth = 26; x.strokeStyle = '#fff'; x.beginPath(); x.arc(W / 2, H / 2, iris * W * 0.62, 0, 7); x.stroke(); }
+    x.save(); x.fillStyle = col; x.beginPath(); x.rect(0, 0, W, H); if (iris > 0) x.arc(W / 2, H / 2, iris * W * 0.62, 0, Math.PI * 2, true); x.fill('evenodd'); if (iris > 0) { x.lineWidth = Math.min(26, iris * W * 0.3); x.strokeStyle = '#fff'; x.beginPath(); x.arc(W / 2, H / 2, iris * W * 0.62, 0, 7); x.stroke(); }
     x.clip('evenodd'); x.fillStyle = 'rgba(255,255,255,.16)'; for (let j = 0; j < 60; j++) { x.beginPath(); x.arc((j % 10) * 213 + ((j / 10) | 0) % 2 * 106, ((j / 10) | 0) * 205 + 40, 34, 0, 7); x.fill(); } x.restore();
-    if (card && ct > 0 && iris < 0.3) word(card, W / 2, H / 2, 170, '#fff3c4', { sc: clamp(1 - iris * 4), wave: (j) => ({ y: Math.sin(ct * 7 + j * 0.7) * 8, s: back(0.05 + j * 0.015, 0.3 + j * 0.015, ct) }) });
-    if (!N && iris === 0) { word('ZURI & THE WIGGLE PALS', W / 2, H / 2, 130, '#fff3c4', { sc: back(16.35, 16.6, t) }); }
+    if (card && ct > 0 && iris < 0.3) word(card, W / 2, H / 2, 170, '#ffd21f', { sc: clamp(1 - iris * 4), wave: (j) => ({ y: Math.sin(ct * 7 + j * 0.7) * 8, s: back(0.05 + j * 0.015, 0.3 + j * 0.015, ct) }) });
+    if (!N && iris === 0) { word('ZURI & THE WIGGLE PALS', W / 2, H / 2, 130, '#ffd21f', { sc: back(16.35, 16.6, t) }); }
   }
-  if (thumb) { word('SO MANY', 560, 800, 175, '#ffe14a', { rot: -0.05 }); word('GIGGLES!', 700, 965, 215, '#ffffff', { rot: -0.05 }); }
+  if (thumb) { word('SO MANY GIGGLES!', W / 2, 955, 190, RB, { rot: -0.025 }); }
 };
 window.jpg = (q = 0.95) => out.toDataURL('image/jpeg', q).slice(23);
