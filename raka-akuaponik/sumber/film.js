@@ -97,7 +97,7 @@ function overlay(t,l,cut,ct){
   subtitle(t);if(t>TL.dur-.7){g.fillStyle=`rgba(0,0,0,${ease((t-TL.dur+.7)/.65)})`;g.fillRect(0,0,W,H)}
   const fl=L.find(x=>x.cut>0&&[15,45,90,131].includes(x.cut)&&Math.abs(t-x.cut)<.16);if(fl){g.fillStyle=`rgba(255,250,225,${.85*(1-Math.abs(t-fl.cut)/.16)})`;g.fillRect(0,0,W,H)}
 }
-function placeProps(G,p,t){for(const k in G.prop)G.prop[k].visible=false;if(p.fish){const f=G.prop.fish;f.visible=true;f.position.set(.01,1.19+.012*Math.sin(t*14),.40);f.rotation.set(0,0,.10*Math.sin(t*14));f.tail.rotation.y=.5*Math.sin(t*20)}if(p.basket){G.prop.basket.visible=true;G.prop.basket.position.set(0,1.1,.36)}if(p.veg){G.prop.veg.visible=true;G.prop.veg.position.set(.015,1.17,.38)}}
+function placeProps(G,p,t){for(const k in G.prop)G.prop[k].visible=false;if(p.fish){const f=G.prop.fish;f.visible=true;f.position.set(.01,1.19+.012*Math.sin(t*14),.465);f.rotation.set(0,0,.10*Math.sin(t*14));f.tail.rotation.y=.5*Math.sin(t*20)}if(p.basket){G.prop.basket.visible=true;G.prop.basket.position.set(0,1.1,.36)}if(p.veg){G.prop.veg.visible=true;G.prop.veg.position.set(.015,1.17,.38)}}
 window.frame=(t,o={})=>{
   let li=0;for(let i=0;i<L.length;i++)if(L[i].cut<=t+1e-6)li=i;const l=L[li],end=li+1<L.length?L[li+1].cut:TL.dur,sh=S[l.shot];
   const ld=l.t1-l.t0,cs=sh.cuts.map((c,i)=>i?l.t0+c[0]*ld:l.cut);let ci=0;cs.forEach((c,i)=>{if(c<=t+1e-6)ci=i});const cut=sh.cuts[ci][1],cb=cs[ci],ce=ci+1<cs.length?cs[ci+1]:end,ct=t-cb,k=ease(ct/(ce-cb)*.92+.04);
